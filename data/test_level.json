@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "width": 8,
+  "height": 10,
+  "dominoes": [
+    { "position": [2, 4], "facing": "EAST" },
+    { "position": [3, 4], "facing": "EAST" },
+    { "position": [5, 4], "facing": "EAST" }
+  ],
+  "balls": [
+    { "position": [1, 4], "direction": "EAST" }
+  ],
+  "targets": [
+    { "position": [3, 4] }
+  ],
+  "walls": [
+    { "position": [4, 4] }
+  ]
+}
